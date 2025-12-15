@@ -1,0 +1,27 @@
+# Python / virtualenv
+__pycache__/
+*.py[cod]
+.Python
+env/
+venv/
+.venv/
+
+# macOS
+.DS_Store
+
+# dbt build artifacts
+target/
+dbt_packages/
+logs/
+
+# Local config / secrets (never commit your real profiles)
+profiles.yml
+*profiles-user.yml
+
+# Editors / IDEs
+.idea/
+.vscode/
+*.swp
+dia2_env
+
+airbnb_dagster/.tmp_d
